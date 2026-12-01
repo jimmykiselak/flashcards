@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alphabet Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav id="modes" role="tablist" aria-label="Mode">
+      <button role="tab" data-mode="sequence" aria-selected="true">A B C</button>
+      <button role="tab" data-mode="random" aria-selected="false">Shuffle</button>
+    </nav>
+    <button id="refresh" class="icon-btn" title="Restart" aria-label="Restart">&#8635;</button>
+  </header>
+
+  <div id="case-options" role="radiogroup" aria-label="Letter case"></div>
+
+  <main>
+    <div id="card" aria-live="polite"></div>
+    <div id="status"></div>
+  </main>
+
+  <footer id="controls"></footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
